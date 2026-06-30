@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>دراسة الاحتياج الفعلي للجمعيات الأهلية | المجال الصحي | بمنطقة الرياض</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --navy:#073b57;
+      --teal:#0f766e;
+      --cyan:#0e9aa7;
+      --green:#4f8f35;
+      --gold:#d8a310;
+      --ink:#102a43;
+      --muted:#62748a;
+      --line:#d7e6ed;
+      --bg:#f6fbfd;
+      --card:#ffffff;
+      --shadow: 0 14px 35px rgba(7,59,87,.10);
+      --radius:22px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:"Tajawal", Arial, sans-serif;
+      background:linear-gradient(180deg,#eef8fb 0%,#ffffff 28%,#f7fbfd 100%);
+      color:var(--ink);
+      line-height:1.75;
+    }
+    .page{max-width:1180px;margin:auto;padding:34px 22px 60px}
+    .topbar{
+      display:grid;
+      grid-template-columns:1.1fr .9fr;
+      gap:18px;
+      align-items:center;
+      margin-bottom:28px;
+    }
+    .brand{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      padding:24px;
+      box-shadow:var(--shadow);
+      min-height:132px;
+      display:flex;
+      align-items:center;
+      gap:20px;
+    }
+    .logo-mark{
+      width:82px;height:82px;border-radius:18px;
+      background:linear-gradient(135deg,var(--teal),var(--navy));
+      display:grid;place-items:center;color:#fff;font-size:35px;font-weight:900;
+      letter-spacing:-3px;
+    }
+    .brand h1{margin:0;color:var(--navy);font-size:31px;font-weight:900;line-height:1.25}
+    .brand p{margin:6px 0 0;color:var(--muted);font-size:18px;font-weight:700}
+    .contact{
+      background:linear-gradient(135deg,var(--navy),#0b6474);
+      color:#fff;border-radius:var(--radius);padding:24px 28px;box-shadow:var(--shadow);
+      min-height:132px;
+    }
+    .contact h2{margin:0 0 10px;font-size:26px}
+    .contact div{font-size:19px;margin:5px 0;direction:ltr;text-align:right}
+    .hero{
+      text-align:center;background:#fff;border:1px solid var(--line);border-radius:28px;padding:36px 36px;margin-bottom:24px;box-shadow:var(--shadow);position:relative;overflow:hidden;
+    }
+    .hero:before{content:"";position:absolute;inset:-120px auto auto -120px;width:300px;height:300px;background:radial-gradient(circle,rgba(14,154,167,.18),transparent 65%)}
+    .hero h2{margin:0;color:var(--navy);font-size:42px;font-weight:900;line-height:1.25}
+    .hero h3{margin:8px 0 16px;color:var(--teal);font-size:31px;font-weight:900}
+    .hero p{max-width:880px;margin:auto;color:#24445a;font-size:20px;font-weight:500}
+    .section{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;margin:20px 0;box-shadow:0 8px 24px rgba(7,59,87,.06)}
+    .section-title{display:flex;align-items:center;justify-content:center;gap:13px;margin:0 0 23px;color:var(--navy);font-size:29px;font-weight:900}
+    .section-title:before,.section-title:after{content:"";height:2px;flex:1;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+    .flow{display:grid;grid-template-columns:repeat(8,1fr);gap:13px}
+    .step{border:1px solid var(--line);border-radius:18px;padding:17px 12px;text-align:center;background:linear-gradient(180deg,#fff,#f7fbfc);position:relative;min-height:205px}
+    .badge{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-weight:900;margin:0 auto 8px;font-size:18px}
+    .step:nth-child(2) .badge,.step:nth-child(4) .badge{background:var(--teal)}
+    .step:nth-child(3) .badge,.step:nth-child(6) .badge{background:var(--green)}
+    .step:nth-child(7) .badge{background:var(--gold)}
+    .icon{font-size:34px;margin-bottom:6px}
+    .step h4{margin:0 0 7px;color:var(--navy);font-size:18px;font-weight:900}
+    .step p{margin:0;color:#43566a;font-size:14.8px;line-height:1.55}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{border:1px solid var(--line);border-radius:18px;padding:20px;background:linear-gradient(180deg,#fff,#f8fcfd)}
+    .card h4{margin:0 0 8px;color:var(--teal);font-size:21px;font-weight:900}
+    .card p,.card li{color:#334e68;font-size:16px;margin:0}
+    ul{margin:8px 0 0;padding:0 20px 0 0}
+    .axes{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}
+    .axis{border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center;background:#fff}
+    .axis b{display:block;color:var(--navy);font-size:17px;margin-top:5px}
+    .axis span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#e8f5f5;color:var(--teal);font-weight:900}
+    .timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+    .phase{border-radius:18px;border:1px solid var(--line);overflow:hidden;background:#fff}
+    .phase h4{margin:0;padding:12px;color:#fff;background:var(--navy);font-size:18px;text-align:center}
+    .phase:nth-child(2) h4{background:var(--cyan)}
+    .phase:nth-child(3) h4{background:var(--green)}
+    .phase:nth-child(4) h4{background:var(--gold)}
+    .phase:nth-child(5) h4{background:var(--navy)}
+    .phase .inside{padding:15px}
+    .duration{display:inline-block;background:#eff7f9;border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--navy);font-weight:900;margin-top:8px}
+    .outputs{display:grid;grid-template-columns:repeat(5,1fr);gap:13px;text-align:center}
+    .output{border:1px dashed #b8d5de;border-radius:16px;padding:17px;background:#fbfdfe;font-weight:800;color:var(--navy)}
+    .success{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .footer{margin-top:24px;text-align:center;background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;border-radius:20px;padding:18px;font-size:20px;font-weight:900}
+    .print-btn{position:fixed;left:20px;bottom:20px;border:0;border-radius:999px;background:var(--navy);color:#fff;padding:13px 19px;font-family:inherit;font-size:16px;font-weight:900;box-shadow:var(--shadow);cursor:pointer}
+    @media (max-width:1000px){.flow,.timeline{grid-template-columns:repeat(2,1fr)}.cards,.axes,.outputs,.success,.topbar{grid-template-columns:1fr}.hero h2{font-size:31px}.hero h3{font-size:25px}}
+    @media print{.print-btn{display:none}body{background:#fff}.page{max-width:none}.section,.hero,.brand,.contact{box-shadow:none}}
+  </style>
+</head>
+<body>
+  <button class="print-btn" onclick="window.print()">طباعة / حفظ PDF</button>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-mark">يمن</div>
+        <div>
+          <h1>جمعية يُمْن الصحيَّة</h1>
+          <p> | جمعية أهلية متخصصة في المجال الصحي  </p>
+        </div>
+      </div>
+      <div class="contact">
+        <h2>تواصل</h2>
+        <div>info@yumn.org.sa ✉</div>
+        <div>051234567 ☎</div>
+        <div>المملكة العربية السعودية - الرياض 📍</div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h2>دراسة الاحتياج الفعلي</h2>
+      <h3>للجمعيات الصحية بمنطقة الرياض</h3>
+      <p>دراسة منهجية لقياس وتحليل الاحتياجات الفعلية للجمعيات الصحية، بهدف تحديد الفجوات، وترتيب الأولويات، واقتراح الحلول والمبادرات القابلة للتنفيذ.</p>
+    </section>
+
+    <section class="section">
+      <h3 class="section-title">مسار دراسة الاحتياج</h3>
+      <div class="flow">
+        <article class="step"><div class="badge">1</div><div class="icon"></div><h4>تحديد أهداف الدراسة</h4><p>تحديد الغرض والنطاق والفئات المستهدفة والمخرجات المطلوبة.</p></article>
+        <article class="step"><div class="badge">2</div><div class="icon"></div><h4>تحديد الفئات المشاركة</h4><p>الجمعيات الصحية، الجهات الإشرافية، الخبراء، وأصحاب العلاقة.</p></article>
+        <article class="step"><div class="badge">3</div><div class="icon"></div><h4>تصميم أدوات جمع البيانات</h4><p>الاستبيان، المقابلات، مجموعات التركيز، التعاميم والمراجع النظامية والإشرافية.</p></article>
+        <article class="step"><div class="badge">4</div><div class="icon"></div><h4>جمع البيانات</h4><p>استبيانات إلكترونية، مقابلات، وثائق رسمية، وتقارير مساندة.</p></article>
+        <article class="step"><div class="badge">5</div><div class="icon"></div><h4>تحليل البيانات</h4><p>تحليل إحصائي ونوعي، تحليل اتجاهات، وتحليل فجوات.</p></article>
+        <article class="step"><div class="badge">6</div><div class="icon"></div><h4>تحديد الفجوات</h4><p>مقارنة الواقع بالمستهدف وتحديد الفجوات وأسبابها.</p></article>
+        <article class="step"><div class="badge">7</div><div class="icon"></div><h4>بناء خارطة الأولويات</h4><p>وفق حجم الاحتياج، الأثر، قابلية التنفيذ، والموارد المتاحة.</p></article>
+        <article class="step"><div class="badge">8</div><div class="icon"></div><h4>التوصيات والمبادرات</h4><p>حلول عملية، مبادرات تنفيذية، وخطة تدخل أولية.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3 class="section-title">منهجية الدراسة</h3>
+      <div class="cards">
+        <div class="card"><h4>منهجية متعددة الأساليب</h4><p>دمج الأساليب الكمية والنوعية لضمان شمولية الفهم وعمق التحليل.</p></div>
+        <div class="card"><h4>منهجية تشاركية</h4><p>إشراك أصحاب العلاقة في جميع مراحل الدراسة لتعزيز الدقة والاعتماد.</p></div>
+        <div class="card"><h4>منهجية قائمة على الأدلة</h4><p>الاعتماد على بيانات موثقة ومؤشرات وتحليل علمي موضوعي.</p></div>
+        <div class="card"><h4>منهجية مرنة</h4><p>قابلة للتكييف حسب طبيعة القطاع والمنطقة وحجم العينة.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3 class="section-title">محاور الدراسة الرئيسية</h3>
+      <div class="axes">
+        <div class="axis"><span>1</span><b>الاحتياج المؤسسي</b></div>
+        <div class="axis"><span>2</span><b>الاحتياج المالي</b></div>
+        <div class="axis"><span>3</span><b>الاحتياج البشري</b></div>
+        <div class="axis"><span>4</span><b>الاحتياج التقني</b></div>
+        <div class="axis"><span>5</span><b>الاحتياج الصحي</b></div>
+        <div class="axis"><span>6</span><b>احتياجات المستفيدين</b></div>
+        <div class="axis"><span>7</span><b>الاحتياج التدريبي</b></div>
+        <div class="axis"><span>8</span><b>الشراكات</b></div>
+        <div class="axis"><span>9</span><b>الابتكار</b></div>
+        <div class="axis"><span>10</span><b>الأولويات المستقبلية</b></div>
+      </div>
+      <p style="text-align:center;margin:18px 0 0;color:var(--muted);font-weight:800">أكثر من 75 مؤشرًا موزعة على المحاور أعلاه لقياس الاحتياج بدقة وشمولية.</p>
+    </section>
+
+    <section class="section">
+      <h3 class="section-title">آليات التنفيذ والخطة الزمنية</h3>
+      <div class="timeline">
+        <article class="phase"><h4>المرحلة 1: التهيئة والتخطيط</h4><div class="inside"><ul><li>تشكيل فريق العمل</li><li>تحديد النطاق والخطة</li><li>اعتماد المنهجية</li></ul><span class="duration">5 أيام عمل</span></div></article>
+        <article class="phase"><h4>المرحلة 2: جمع البيانات</h4><div class="inside"><ul><li>تطبيق الاستبيانات</li><li>إجراء مقابلات ولقاءات</li><li>جمع الوثائق</li></ul><span class="duration">14 يوم عمل</span></div></article>
+        <article class="phase"><h4>المرحلة 3: تحليل البيانات</h4><div class="inside"><ul><li>استخلاص البيانات</li><li>التحليل الكمي والنوعي</li><li>تحليل الفجوات</li></ul><span class="duration">5 أيام</span></div></article>
+        <article class="phase"><h4>المرحلة 4: صياغة المخرجات</h4><div class="inside"><ul><li>إعداد التوصيات</li><li>تحديد الأولويات</li><li>إعداد التقرير النهائي</li></ul><span class="duration">3 أيام عمل</span></div></article>
+        <article class="phase"><h4>المرحلة 5: الاعتماد والتسليم</h4><div class="inside"><ul><li>مراجعة النتائج</li><li>اعتماد المخرجات</li><li>تسليم التقرير</li></ul><span class="duration">3 أيام عمل</span></div></article>
+      </div>
+      <p style="text-align:center;margin:20px 0 0;font-size:22px;color:var(--navy);font-weight:900">إجمالي المدة المتوقعة: 30 يوم عمل</p>
+    </section>
+
+    <section class="section">
+      <h3 class="section-title">مخرجات الدراسة</h3>
+      <div class="outputs">
+        <div class="output">تقرير تنفيذي مختصر</div>
+        <div class="output">وثيقة الدراسة ومراجعها</div>
+        <div class="output">مصفوفة الفجوات والأولويات</div>
+        <div class="output">خارطة الاحتياج والأولويات</div>
+        <div class="output">مبادرات وتوصيات تنفيذية</div>
+        <div class="output">منصة رقمية (مقترح)</div>
+        <div class="output">مؤشرات أداء ومتابعة</div>
+        <div class="output">لوحة متابعة تنفيذية</div>
+        <div class="output">تقارير مقارنة</div>
+        <div class="output">خارطة طريق للتطوير</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3 class="section-title">عوامل نجاح الدراسة</h3>
+      <div class="success">
+        <div class="card"><h4>جودة البيانات</h4><p>ضمان دقة البيانات وموثوقيتها قبل التحليل.</p></div>
+        <div class="card"><h4>مشاركة أصحاب العلاقة</h4><p>توسيع المشاركة لضمان واقعية النتائج وقابليتها للاعتماد.</p></div>
+        <div class="card"><h4>التحليل الموضوعي</h4><p>الالتزام بالمنهجية العلمية والحياد في تفسير النتائج.</p></div>
+        <div class="card"><h4>التركيز على الاحتياج الفعلي</h4><p>الابتعاد عن الانطباعات وربط النتائج بالأدلة والمؤشرات.</p></div>
+        <div class="card"><h4>مخرجات قابلة للتنفيذ</h4><p>تحويل النتائج إلى خطط ومبادرات عملية.</p></div>
+        <div class="card"><h4>متابعة الأثر</h4><p>وضع مؤشرات قابلة للقياس والمتابعة بعد انتهاء الدراسة.</p></div>
+      </div>
+    </section>
+
+    <div class="footer">هذه الدراسة خاصة بجمعية يُمن الصحية للوقوف على احتياجات المجال الصحي | 30 يونيو 2026 </div>
+  </main>
+</body>
+</html>
